@@ -1,8 +1,8 @@
-[![arckhe-inema-sitefilm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-inema-sitefilm/)
+[![arckhe-sitefilm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sitefilm/)
 
 # arckhe-sitefilm — Sinal
 
-Site scroll-film do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inema-sitefilm): a página inteira é um plano-sequência que roda conforme o visitante rola, e se dissolve no conteúdo do portal ao final. Construído com a skill [scroll-film-studio](https://github.com/linnoff88-dev/fable5skill) (fable5skill).
+Site scroll-film do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-sitefilm): a página inteira é um plano-sequência que roda conforme o visitante rola, e se dissolve no conteúdo do portal ao final. Construído com a skill [scroll-film-studio](https://github.com/linnoff88-dev/arckhe-fable5skill) (fable5skill).
 
 **Jornada:** Ruído (dados dispersos) → Convergência → Núcleo → Rede → Portal — literalizando o slogan "acesso centralizado aos seus cursos e plataformas".
 
@@ -10,11 +10,11 @@ Site scroll-film do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inema-si
 
 | Versão | URL | Lane / Engine | Estética |
 |---|---|---|---|
-| **Filme I** | [/](https://linnoff88-dev.github.io/arckhe-arckhe-sitefilm/arckhe-sitefilm/) | Lane C — Agnes AI (US$0), keyframes interpolados | partículas ciano/violeta, orgânico |
-| **Filme II** | [/index2.html](https://linnoff88-dev.github.io/arckhe-arckhe-sitefilm/arckhe-sitefilm/index2.html) | Lane C (mesma footage) — *Director's Cut* | abertura com o filme dentro das letras SINAL, voo pela tipografia, dots de capítulo clicáveis, timeline de scrub |
-| **Filme III** | [/index3.html](https://linnoff88-dev.github.io/arckhe-arckhe-sitefilm/arckhe-sitefilm/index3.html) | Lane B — Kie.ai Seedance v1 Lite (720p) | neon-geométrico, túnel roxo/verde |
-| **Code I** | [/lane-a.html](https://linnoff88-dev.github.io/arckhe-arckhe-sitefilm/arckhe-sitefilm/lane-a.html) | Lane A — GSAP + Lenis puro | vertical, ciano, partículas em canvas |
-| **Code II** | [/lane-a2.html](https://linnoff88-dev.github.io/arckhe-arckhe-sitefilm/arckhe-sitefilm/lane-a2.html) | Lane A v2 — corrida horizontal pinada | âmbar, números outline, containerAnimation |
+| **Filme I** | [/](https://linnoff88-dev.github.io/arckhe-sitefilm/) | Lane C — Agnes AI (US$0), keyframes interpolados | partículas ciano/violeta, orgânico |
+| **Filme II** | [/index2.html](https://linnoff88-dev.github.io/arckhe-sitefilm/index2.html) | Lane C (mesma footage) — *Director's Cut* | abertura com o filme dentro das letras SINAL, voo pela tipografia, dots de capítulo clicáveis, timeline de scrub |
+| **Filme III** | [/index3.html](https://linnoff88-dev.github.io/arckhe-sitefilm/index3.html) | Lane B — Kie.ai Seedance v1 Lite (720p) | neon-geométrico, túnel roxo/verde |
+| **Code I** | [/lane-a.html](https://linnoff88-dev.github.io/arckhe-sitefilm/lane-a.html) | Lane A — GSAP + Lenis puro | vertical, ciano, partículas em canvas |
+| **Code II** | [/lane-a2.html](https://linnoff88-dev.github.io/arckhe-sitefilm/lane-a2.html) | Lane A v2 — corrida horizontal pinada | âmbar, números outline, containerAnimation |
 
 ## Como cada filme foi feito
 
